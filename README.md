@@ -1,5 +1,9 @@
 NYC 311 Heat and Hot-Water Resolution Analysis
 
+Quick Summary
+
+Key finding: In raw data, higher-poverty ZIP codes appear to have faster heat/hot-water complaint closure. After adjustment for complaint context, borough, timing, and ZIP population, the relationship reverses: a 10-point increase in ZIP poverty is associated with 4.8% lower odds of closure within 72 hours. The result is similar at 24 hours and in continuous resolution-time models.
+
 Overview
 
 This project examines whether neighborhood socioeconomic conditions are associated with how quickly New York City heat and hot-water complaints are recorded as closed.
