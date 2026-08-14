@@ -1,0 +1,21 @@
+# Large/raw data
+data/raw/
+data/processed/
+*.csv
+
+# Keep final output tables
+!outputs/tables/
+!outputs/tables/*.csv
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Credentials and environment variables
+.Renviron
+.env
+
+# macOS
+.DS_Store

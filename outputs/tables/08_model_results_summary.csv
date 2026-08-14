@@ -1,0 +1,7 @@
+"outcome","predictor","scale","effect","conf_low","conf_high","p_value","effect_measure"
+"Resolved within 72 hours","Poverty rate","10 percentage points",0.952456473897949,0.911745234498807,0.994985551165281,0.0288482730346253,"Odds ratio"
+"Resolved within 72 hours","Median household income","$10,000",1.00071256639928,0.991603692630044,1.00990511430362,0.878649206344378,"Odds ratio"
+"Resolved within 72 hours","Bachelor's attainment","10 percentage points",1.00689918205955,0.985280675508044,1.02899203042768,0.534671084646354,"Odds ratio"
+"Log resolution time","Poverty rate","10 percentage points",2.04724241174248,0.571645854401859,3.54448905924059,0.00639070910069462,"Percent change in resolution time"
+"Log resolution time","Median household income","$10,000",0.0130111812050471,-0.349360928579756,0.376701030114979,0.943993163826762,"Percent change in resolution time"
+"Log resolution time","Bachelor's attainment","10 percentage points",-0.228264332850281,-1.21916880317336,0.772580240804688,0.653615246946476,"Percent change in resolution time"
